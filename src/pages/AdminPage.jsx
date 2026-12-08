@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import qnuLogo from '../assets/logo.webp';
 
-const API_BASE = 'http://localhost:8080/api';
+const API_BASE = 'https://qnu-stu-be.onrender.com/api';
 
 export default function AdminPage() {
   const [token, setToken] = useState(() => localStorage.getItem('qnu_admin_token') || '');

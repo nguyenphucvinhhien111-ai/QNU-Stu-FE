@@ -208,7 +208,7 @@ function GuestForm() {
     });
 
     try {
-      const res = await fetch('http://localhost:8080/api/requests/submit', {
+      const res = await fetch('https://qnu-stu-be.onrender.com/api/requests/submit', {
         method: 'POST',
         body,
       });
